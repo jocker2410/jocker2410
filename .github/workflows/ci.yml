@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+permissions:
+  contents: read
+
+jobs:
+  markdown:
+    name: README lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check README for placeholder links
+        run: |
+          set -e
+          if grep -nE '\(https://twitter\.com/x\)|\(https://dev\.to/t/python\)|rahuldkjain/github-profile-readme-generator' README.md; then
+            echo "::error::README contains placeholder links from the profile generator template"
+            exit 1
+          fi
+          echo "README contains no placeholder links"
+
+      - name: Check README for third-party tracking embeds
+        run: |
+          set -e
+          if grep -nE 'komarev\.com/ghpvc|github-profile-trophy\.vercel\.app|github-readme-stats\.vercel\.app|github-readme-streak-stats' README.md; then
+            echo "::error::README embeds third-party visitor tracking"
+            exit 1
+          fi
+          echo "README contains no third-party tracking embeds"
