@@ -45,5 +45,3 @@ weak spots in the tooling my team relies on, and writing the scripts that make t
 - Email: available on request
 
 ---
-
-*Repositories are public by default — treat them as published work, not as private storage.*
