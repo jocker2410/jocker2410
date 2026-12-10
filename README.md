@@ -1,47 +1,49 @@
-<h1 align="center">🔥 Coding for fun 😎</h1>
+# Alex Herzog
 
-<p align="center">
-  <img src="https://i.giphy.com/3ohhwhKTtFWpP7bQOs.webp" height="150" alt="Funny GIF" />
-</p>
+**Security Analyst at Check Point** — network security, vulnerability research and the tooling around it.
 
-<h3 align="center">Nice to know / Connect:</h3>
-<p align="center">
-  <a href="https://dev.to/t/python" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="DEV.TO" height="30" width="40" />
-  </a>
-  <a href="https://twitter.com/x" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40" />
-  </a>
-  <a href="https://www.youtube.com/jocker2410" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" height="30" width="40" />
-  </a>
-</p>
+I work on the defensive side: reading advisories, reproducing CVEs in a controlled lab, hunting for the
+weak spots in the tooling my team relies on, and writing the scripts that make that repeatable.
+
+## Focus
+
+- **Network & application security** — exposure analysis, service hardening, TLS and header reviews
+- **Vulnerability research** — PoC development and validation for publicly disclosed CVEs
+- **Security tooling** — reconnaissance and enumeration scripts, API clients, log and traffic analysis
+- **Infrastructure security** — Linux and container environments, self-hosted services, firewalls
+
+## Tooling
+
+| Area | Tools |
+|------|-------|
+| Languages | Python, C, Java, Bash, PHP, SQL |
+| Platforms | Linux (Kali, Debian), Windows, macOS |
+| Networking | nmap, tcpdump, Wireshark, iptables/nftables, pfSense, OPNsense |
+| Web & AppSec | Burp Suite, OWASP ZAP, Laravel, DevTools/CDP |
+| Infrastructure | Docker, Proxmox, Nginx, Git, Gitea, n8n, Home Assistant |
+| Data | MariaDB, PostgreSQL, Supabase |
+
+## Selected work
+
+| Repository | Description |
+|------------|-------------|
+| [`CVE-2024-6387_poc`](https://github.com/jocker2410/CVE-2024-6387_poc) | Proof of concept for the regreSSHion vulnerability (CVE-2024-6387) |
+| [`Network_Tools`](https://github.com/jocker2410/Network_Tools) | Network reconnaissance and service enumeration utilities |
+| [`git_api_req`](https://github.com/jocker2410/git_api_req) | GitHub REST API client and request helper |
+| [`Training_c`](https://github.com/jocker2410/Training_c) | Security training material and lab exercises |
+
+## Background
+
+- **Check Point** — Security Analyst
+- **Imkerei Herzog** — fourth-generation beekeeping operation, family business
+- Based in Berlin, working remotely across German and international infrastructure
+
+## Contact
+
+- X: [@J0ck3r-_](https://x.com/J0ck3r_-)
+- GitHub: [@jocker2410](https://github.com/jocker2410)
+- Email: available on request
 
 ---
 
-<h3 align="center">💻 Technologies</h3>
-<p align="center"> 
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="45" height="45"/> 
-  </a>&nbsp;&nbsp;
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="45" height="45"/> 
-  </a>&nbsp;&nbsp;
-  <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="MariaDB" width="45" height="45"/> 
-  </a>&nbsp;&nbsp;
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45"/> 
-  </a> 
-</p>
-
----
-
-<h3 align="center">📊 GitHub Stats</h3>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/?username=jocker2410&count_private=true&theme=tokyonight&show_icons=true" alt="jocker2410 stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jocker2410&theme=tokyonight" alt="jocker2410 streak" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jocker2410&langs_count=5&theme=tokyonight&layout=compact" alt="Top Languages" />
-</p>
+*Repositories are public by default — treat them as published work, not as private storage.*
